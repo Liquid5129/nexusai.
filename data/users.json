@@ -1,0 +1,86 @@
+{
+  "7c85f6a7-5a77-45dc-a8e8-b930d86912b4": {
+    "id": "7c85f6a7-5a77-45dc-a8e8-b930d86912b4",
+    "username": "arfabi",
+    "email": "arfabi@gmail.com",
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "created_at": "2026-04-13T20:54:52.665844",
+    "avatar": "A",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas, ramah, dan membantu.",
+    "message_count": 6
+  },
+  "61431f6e-0475-4937-8511-5fb67f099a60": {
+    "id": "61431f6e-0475-4937-8511-5fb67f099a60",
+    "username": "hai",
+    "email": "p@gmail.com",
+    "password": "d2a10e8b0da548f8b5d7e01897fb3597:06d6e78111fd1397cb554987fb36c1ed85e52393fc384e0a7c867be5da8cb928",
+    "created_at": "2026-05-09T09:19:15.434193",
+    "avatar": "H",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas, ramah, dan membantu.",
+    "message_count": 0
+  },
+  "307fdd0f-c898-4ffe-a744-6a3e66891d6c": {
+    "id": "307fdd0f-c898-4ffe-a744-6a3e66891d6c",
+    "username": "pa",
+    "email": "papaap@gmail.com",
+    "password": "c7c7a187fc69447b9c916aadeca34529:940a2497beebe95695c5a78cf4e28b637cbdf1d397d1cdf482e83103a655e920",
+    "created_at": "2026-05-09T11:35:57.640969",
+    "avatar": "P",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas, ramah, dan membantu.",
+    "message_count": 0
+  },
+  "0d65dcd6-f039-49a5-a4c1-637045a3f075": {
+    "id": "0d65dcd6-f039-49a5-a4c1-637045a3f075",
+    "username": "babab",
+    "email": "ap@gmail.com",
+    "password": "83c0a7acae92441685fbb8b5bc2f6730:c71df202e300480071a8dd649eb66c29685821cfe8af651d37cf4e243c198451",
+    "created_at": "2026-05-09T15:18:04.518387",
+    "avatar": "B",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas, ramah, dan membantu.",
+    "message_count": 1
+  },
+  "8625a850-342a-4d4d-86fa-8d04c0093919": {
+    "id": "8625a850-342a-4d4d-86fa-8d04c0093919",
+    "username": "apa",
+    "email": "paa@gmail.com",
+    "password": "abc4ac245090491aa2b0b5e723c69f5f:72a26e56adcd999a20f0e12b52b3731f320de5643ba377f7fc877b8a07934626",
+    "created_at": "2026-05-11T20:01:47.285072",
+    "avatar": "A",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas.",
+    "message_count": 2
+  },
+  "3c1f3c3e-30bf-476c-a227-aeaa9c5e3511": {
+    "id": "3c1f3c3e-30bf-476c-a227-aeaa9c5e3511",
+    "username": "ciko",
+    "email": "ciko@ahhahah.com",
+    "password": "5c99610102204bd29e5260b2485e5a23:fb71400089374971b1cb011870047f9210fff56daf4438ea67c953becda540f1",
+    "created_at": "2026-05-11T20:15:54.632878",
+    "avatar": "C",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas.",
+    "message_count": 2
+  },
+  "be21e628-9dba-4bd1-8f77-8af653c7ee67": {
+    "id": "be21e628-9dba-4bd1-8f77-8af653c7ee67",
+    "username": "c",
+    "email": "c@gmail.com",
+    "password": "693daeac480a4ec28376e22bf03c7884:9f0b1e00b6cea1db97180648f72d3bcea5fe2058a2766493bab53e8d8f6a552b",
+    "created_at": "2026-05-15T18:44:45.772475",
+    "avatar": "C",
+    "theme": "dark",
+    "model": "llama-3.3-70b-versatile",
+    "system_prompt": "Kamu adalah NexusAI, asisten AI yang cerdas.",
+    "message_count": 10
+  }
+}
